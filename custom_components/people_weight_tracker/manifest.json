@@ -1,0 +1,15 @@
+{
+  "domain": "people_weight_tracker",
+  "name": "People Weight Tracker",
+  "after_dependencies": ["recorder"],
+  "codeowners": ["@Zehir"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/Zehir/people-weight-tracker",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Zehir/people-weight-tracker/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}
